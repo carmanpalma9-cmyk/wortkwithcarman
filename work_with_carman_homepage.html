@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Work with Carman</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0d0d0d;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #00ffff, #8a2be2);
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    header img {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 60px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      text-shadow: 0 0 10px #00ffff;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2em;
+      color: #00ffff;
+      text-shadow: 0 0 10px #8a2be2;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(138, 43, 226, 0.6);
+    }
+
+    .icon {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #8a2be2;
+      text-shadow: 0 0 10px #00ffff;
+    }
+
+    .skills ul {
+      list-style: none;
+      padding: 0;
+      text-align: center;
+    }
+
+    .skills li {
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    .credentials .card {
+      text-align: center;
+    }
+
+    .cv-button {
+      display: inline-block;
+      padding: 10px 20px;
+      background: linear-gradient(90deg, #00ffff, #8a2be2);
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 0 12px rgba(0, 255, 255, 0.5);
+      margin-top: 15px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cv-button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 18px rgba(138, 43, 226, 0.7);
+    }
+
+    .cta {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: #1a1a1a;
+    }
+
+    .cta h2 {
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+      header img {
+        width: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>WORK WITH CARMAN</h1>
+  <p>Smart design. Sharp copy.</p>
+  <img src="Neon owl logo with c.png" alt="Owl Logo" style="width: 100px;"/>
+</header>
+
+<section class="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">✍️</div><h3>Copywriting</h3><p>Persuasive, SEO-friendly content that converts.</p></div>
+    <div class="card"><div class="icon">🎨</div><h3>Branding</h3><p>Visual identity and messaging that stands out.</p></div>
+    <div class="card"><div class="icon">🧾</div><h3>Admin Support</h3><p>Reliable virtual assistance and task management.</p></div>
+    <div class="card"><div class="icon">🛒</div><h3>E-Commerce</h3><p>Product listings, inventory, and customer service.</p></div>
+  </div>
+</section>
+
+<section class="portfolio">
+  <h2>Portfolio</h2>
+  <div class="grid">
+    <div class="card"><h3>Copy That Converts</h3><p>Craft persuasive calls-to-action that create a sense of urgency, encouraging immediate action.</p><a href="https://drive.google.com/drive/folders/1exQHnj7FOXMw88vpAe-B9WJpbJm28VoV?usp=drive_link" class="cv-button" target="_blank">View Samples</a></div>
+    <div class="card"><h3>Logo Redesign</h3><p>Modernized law firm branding.</p><a href="https://drive.google.com/drive/folders/1ve3Lrm13cfQZ8qdlK_G3VAuzrOV3woBb?usp=drive_link" class="cv-button" target="_blank">View Samples</a></div>
+    <div class="card"><h3>Videos</h3><p>Streamlined listings for retailer.</p><a href="https://drive.google.com/drive/folders/1fYkwRg25c-vwhFDU5w1EfT8OEMU7pYbc?usp=drive_link" class="cv-button" target="_blank">View Samples</a></div>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>Web Design</li>
+    <li>Content Strategy</li>
+    <li>Project Management</li>
+    <li>SEO</li>
+  </ul>
+</section>
+
+<section class="credentials">
+  <h2>Credentials & Certificates</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">📄</div>
+      <h3>Curriculum Vitae</h3>
+      <p>Download my full CV showcasing experience and skills.</p>
+      <a href="https://drive.google.com/file/d/1scfNDxYIz07P-kqiBVfkqwoGsH_iLKaC/view?usp=drive_link" class="cv-button" target="_blank">Download CV</a>
+    </div>
+    <div class="card">
+      <div class="icon">🎓</div>
+      <h3>Diploma</h3>
+      <p>View my academic credentials and degree.</p>
+      <a href="https://drive.google.com/file/d/1XXVRJBUeICfAdK_5jceOSWya011pHNrb/view?usp=drive_link" class="cv-button" target="_blank">View Diploma</a>
+    </div>
+    <div class="card">
+      <div class="icon">🏅</div>
+      <h3>Certificates</h3>
+      <p>Recognitions for leadership, branding, and excellence.</p>
+      <a href="https://drive.google.com/drive/folders/1V2knTyXoopSu1UfLG2J37c6kOOltJkg-?usp=drive_link" class="cv-button" target="_blank">View Certificates</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Start a project</h2>
+  <p>Get in touch to discuss your next project.</p>
+  <a href="https://mail.google.com/mail/manpalma72@gmail.com" class="cv-button" target="_blank">Contact Me</a>
+</section>
+
+</body>
+</html>
